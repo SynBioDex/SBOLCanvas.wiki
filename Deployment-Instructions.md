@@ -1,6 +1,7 @@
 Before Deployment
 * Make sure you have SSH access to the server
 * Make sure you have an SSL certification
+* Make sure Java 8 is installed
 * Install nodejs and angular with the directions found [here](https://www.tecmint.com/install-angular-cli-on-linux/)
 * Install tomcat 9 with the directions found [here](https://linuxize.com/post/how-to-install-tomcat-9-on-ubuntu-18-04/)
 
