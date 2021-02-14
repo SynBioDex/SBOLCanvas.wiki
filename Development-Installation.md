@@ -7,7 +7,7 @@
 * Clone the repository to your device and navigate your shell to SBOLCanvasFrontend/
 * Run "npm install"
 
-Now you can run the front-end with "ng serve -o". If you make changes to a file and save them ng will automatically recompile and update your browser. SBOLCanvas expects that you will be running the back-end at localhost, so even if you don't intend on doing back-end development you will still need to set up a local server.
+Now you can run the front-end with "ng serve -o". If you make changes to a file and save them ng will automatically recompile and update your browser. If you don't want to, or are unable to run the back-end locally, you can change the backendURL in src/app/environments/environment.ts. If you do this please be sure to not commit the change to environment.ts.
 
 # Set up the backend for development
 * Make sure you have the Java 8 jdk found [here](https://www.oracle.com/java/technologies/javase-jdk8-downloads.html)
