@@ -19,6 +19,7 @@ There are no canonical classes related to these cells. They are differentiated b
 * Backbone
 * SequenceFeatureGlyph
 * Text
+
 The cell type can be determined by calling '.isCircuitContainer', 'isMolecularSpecies', etc.. as defined by the mxCell extensions in graph-base.ts.
 
 ### View Cell
