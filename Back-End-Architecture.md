@@ -1,25 +1,25 @@
 # Servlets
 HTTPServlets used to respond to REST endpoints.
-### Convert
-Used to convert SBOL records to mxGraph and mxGraph to SBOL records.
+### [Convert](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasBackend/src/servlets/Convert.java)
+Used to convert SBOL records to mxGraph, and mxGraph to SBOL records.
 
-### Data
+### [Data](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasBackend/src/servlets/Data.java)
 Responds with the corresponding SBOL data needed. For instance possible role refinements of a sequence feature given the part role.
 
-### Echo
-Used to generate Images from a graph.
+### [Echo](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasBackend/src/servlets/Echo.java)
+Used to generate Images from a graph, as the javascript mxGraph library doesn't have this functionality.
 
-### Enumerate
+### [Enumerate](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasBackend/src/servlets/Enumerate.java)
 Used to generate an enumerated SBOL record from a combinatorial design.
 
-### Export
-Used to convert a graph to a supported export format.
+### [Export](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasBackend/src/servlets/Export.java)
+Used to convert a graph to a supported export format. (SBOL2, SBOL1, GenBank, GFF, Fasta)
 
-### SynBioHub
-Any requests that involve SynBioHub should be put in this servlet.
+### [SynBioHub](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasBackend/src/servlets/SynBioHub.java)
+Any requests that interact with SynBioHub are in this servlet.
 
-# Data
-Data containers that exist in the frontend such as glyphInfo, interactionInfo, etc...
+# [Data](https://github.com/SynBioDex/SBOLCanvas/tree/final/SBOLCanvasBackend/src/data)
+Data containers that exist in the frontend such as glyphInfo, interactionInfo, etc... 
 
-# Utils
-Various classes used in Servlets. Most notably the MxToSBOL and SBOLToMx converters.
+# [Utils](https://github.com/SynBioDex/SBOLCanvas/tree/final/SBOLCanvasBackend/src/utils)
+Various classes used in Servlets. Most notably the [MxToSBOL](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasBackend/src/utils/MxToSBOL.java) and [SBOLToMx](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasBackend/src/utils/SBOLToMx.java) converters.
