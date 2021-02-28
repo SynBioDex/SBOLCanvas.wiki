@@ -15,6 +15,9 @@ The glyph service handles loading stencils for use in rendering.
 ### [Login Service](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasFrontend/src/app/login.service.ts)
 The Login service handles login to SynBioHub instances, and keeping track of user tokens.
 
+### [Metadata Service](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasFrontend/src/app/metadata.service.ts)
+Used to share variables across multiple classes without causing blocking issues.
+
 # Components
 Components are Angular's way of defining graphical components.
 ### [banner](https://github.com/SynBioDex/SBOLCanvas/tree/final/SBOLCanvasFrontend/src/app/banner)
