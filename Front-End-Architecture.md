@@ -1,4 +1,7 @@
 # Services
+
+[[/images/Service-Flows.png]]
+
 ### Graph Service
 This is the main workhorse service of SBOLCanvas. It is responsible for manipulating the mxGraph structure that represents a diagram. It has been split into four classes to keep organization clean. These classes are
 * [graph.service.ts](https://github.com/SynBioDex/SBOLCanvas/blob/final/SBOLCanvasFrontend/src/app/graph.service.ts) - Contains all of the public methods that components or other services may need access to.
@@ -19,6 +22,9 @@ The Login service handles login to SynBioHub instances, and keeping track of use
 Used to share variables across multiple classes without causing blocking issues.
 
 # Components
+
+[[/images/Component-Flows.png]]
+
 Components are Angular's way of defining graphical components.
 ### [banner](https://github.com/SynBioDex/SBOLCanvas/tree/final/SBOLCanvasFrontend/src/app/banner)
 The SBOLCanvas logo on the toolbar.
