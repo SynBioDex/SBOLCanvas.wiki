@@ -1,4 +1,5 @@
 # Set up the front-end for development
+Note that currently SBOLCanvas requires node-sass 4.13, which seems to only like node 10 linked here https://nodejs.org/dist/latest-v10.x/.
 * Install nodejs on your device
   * Windows/Mac link https://nodejs.org/en/download/
   * Linux "sudo apt install nodejs"
