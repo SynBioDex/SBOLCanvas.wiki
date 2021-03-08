@@ -1,5 +1,4 @@
 # Set up the front-end for development
-Note that currently SBOLCanvas requires node-sass 4.13, which seems to only like node 10 linked here https://nodejs.org/dist/latest-v10.x/.
 * Install nodejs on your device
   * Windows/Mac link https://nodejs.org/en/download/
   * Linux "sudo apt install nodejs"
@@ -7,6 +6,8 @@ Note that currently SBOLCanvas requires node-sass 4.13, which seems to only like
 * Install angular "npm install -g @angular/cli"
 * Clone the repository to your device and navigate your shell to SBOLCanvasFrontend/
 * Run "npm install"
+
+Note: you may need to install an older version of nodejs. Currently nodejs 10 works. You will also likely need to run "npm install --save-dev --unsafe-perm node-sass".
 
 Now you can run the front-end with "ng serve -o". If you make changes to a file and save them ng will automatically recompile and update your browser. If you don't want to, or are unable to run the back-end locally, you can change the backendURL in src/app/environments/environment.ts. If you do this please be sure to not commit the change to environment.ts.
 
